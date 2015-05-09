@@ -3,7 +3,9 @@ Welcome to the awayosiyasu.github.io wiki!
 * Now Testing
 * テスト中です
 
-h2. 見出し
+# 見出し
+## 見出し２
+### 見出し３
 
 |項目1|項目2|
 |---|---|
