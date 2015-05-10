@@ -1,5 +1,3 @@
-<link href="http://jasonm23.github.com/markdown-css-themes/markdark.css" rel="stylesheet"></link>
-
 Welcome to the awayosiyasu.github.io wiki!
 
 * Now Testing
@@ -13,4 +11,7 @@ Welcome to the awayosiyasu.github.io wiki!
 |---|---|
 |項目1-2|項目2-2|
 
-[[テスト2]]
+<table>
+<thead><tr><th>項目1</th><th>項目2</th></tr></thead>
+<tbody><tr><td>あ</td><td>い</td></tr></tbody>
+</table>
