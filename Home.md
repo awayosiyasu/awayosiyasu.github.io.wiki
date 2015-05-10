@@ -1,4 +1,4 @@
-<link href="http://kevinburke.bitbucket.org/markdowncss/markdown.css" rel="stylesheet"></link>
+<link href="http://jasonm23.github.com/markdown-css-themes/markdark.css" rel="stylesheet"></link>
 
 Welcome to the awayosiyasu.github.io wiki!
 
