@@ -31,3 +31,10 @@
 * SSL/TLS
   * FTPなどの様々なアプリケーションに利用されて、アプリケーション層とトランスポート層(TCP)との間で暗号化する
   * HTTP, SMTP, POP, FTP など通信を平文で行うプロトコルに暗号化を提供する
+
+* IPsec
+  * IKE (Internet Key Exchange) IPsec の鍵交換のためのプロトコル
+  * トンネルモード＝IPヘッダとデータ部分をまとめて暗号化した後、新たなIPヘッダを付加して送信
+  * トランスポートモード=パケットのデータ部分だけが暗号化される
+  * AH(Authentication Header)はメッセージ認証のために使用されるプロトコルで暗号化の機能を持たない
+  * 認証と暗号化、両方の機能を持つプロトコルがESP(Encapsulated Security Payload)です。
