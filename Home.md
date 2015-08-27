@@ -6,8 +6,7 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[Article:気になる記事]]
 * [[Bookmark:参考サイト]]
 * [[Github Pages:メモ]]
-
-* [[Study: セキュリティエンジニア]] 平成22年秋季
+* [[Study: セキュリティエンジニア]]
 
 ## イタリア旅行
 
