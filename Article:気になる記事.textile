@@ -1,20 +1,19 @@
 h3. 気になる記事
-# あ
-# あ
-# あ
 
 h4. 2015/11/30
+
 *　Windows10 Upgrade に失敗
 ** Intel(R) Dynamic Power Performance Management をアンインストールしているのにインストールしていないと言われる
 ** https://www.value-web.asia/windows/windows10/lets-noteにwindows10をアプリ引継ぎでインストール/
-*** 手順
-   # http://faq.askpc.panasonic.co.jp/faq/docs/003376 から、etm_6071084.exe をダウンロード
-   # 実行→展開
-   # setup.exe でインストール、再起動
-   # C:\util2\drivers\etm3フォルダ内の LPOSetting.js を Windows Script Host で起動
-    * Windows Script Host (c:¥windows¥system32¥cscript.exe)
-   # 再起動
-   # C:\util2\drivers\etm3\Bin\CoInstallers\DptfInvalidPolicyRemover.exe を実行
+
+* 手順
+## http://faq.askpc.panasonic.co.jp/faq/docs/003376 から、etm_6071084.exe をダウンロード
+## 実行→展開
+## setup.exe でインストール、再起動
+## C:\util2\drivers\etm3フォルダ内の LPOSetting.js を Windows Script Host で起動
+** Windows Script Host (c:¥windows¥system32¥cscript.exe)
+## 再起動
+## C:\util2\drivers\etm3\Bin\CoInstallers\DptfInvalidPolicyRemover.exe を実行
 
 
 * 2015/11/16 高橋書店：手帳に関する意識と実態調査
