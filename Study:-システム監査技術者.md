@@ -2,6 +2,15 @@
 
 システム監査技法
 
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       |        This |     This     |
+| column     |      column |    column    |
+| will       |        will |     will     |
+| be         |          be |      be      |
+| left       |       right |    center    |
+| aligned    |     aligned |   aligned    |
+
 |技法|解説|対象|
 
 |テストデータ法|テストデータを作成し実行することでシステムが正しく稼動していることを検証する。|システムのテスト|
