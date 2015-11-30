@@ -5,13 +5,13 @@
   * Intel(R) Dynamic Power Performance Management をアンインストールしているのにインストールしていないと言われる
  * https://www.value-web.asia/windows/windows10/lets-noteにwindows10をアプリ引継ぎでインストール/
   * 手順
-1. http://faq.askpc.panasonic.co.jp/faq/docs/003376 から、etm_6071084.exe をダウンロード
-2. 実行→展開
-3. setup.exe でインストール、再起動
-4. C:\util2\drivers\etm3フォルダ内の LPOSetting.js を Windows Script Host で起動
- * Windows Script Host (c:¥windows¥system32¥cscript.exe)
-5. 再起動
-6. C:\util2\drivers\etm3\Bin\CoInstallers\DptfInvalidPolicyRemover.exe を実行
+   1. http://faq.askpc.panasonic.co.jp/faq/docs/003376 から、etm_6071084.exe をダウンロード
+   2. 実行→展開
+   3. setup.exe でインストール、再起動
+   4. C:\util2\drivers\etm3フォルダ内の LPOSetting.js を Windows Script Host で起動
+    * Windows Script Host (c:¥windows¥system32¥cscript.exe)
+   5. 再起動
+   6. C:\util2\drivers\etm3\Bin\CoInstallers\DptfInvalidPolicyRemover.exe を実行
 
 
 * 2015/11/16 高橋書店：手帳に関する意識と実態調査
