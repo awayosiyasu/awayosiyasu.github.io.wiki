@@ -1,5 +1,11 @@
 ## 気になる記事
 
+### 2015/12/02
+http://ascii.jp/elem/000/000/984/984291/
+
+日本の「アプリ経済」市場規模は約8200億円、グーグル発表
+http://innovation-nippon.jp/reports/NRI_Internet%20and%20Japan%20Economy_hi.pdf
+
 ### 2015/12/01
 http://www.zeiken.co.jp/kakutei/furusatotax_column.html
 
