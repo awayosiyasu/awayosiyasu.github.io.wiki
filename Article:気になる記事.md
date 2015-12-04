@@ -1,5 +1,13 @@
 ## 気になる記事
 
+### 2015/12/04
+
+■「全世界アプリの売上92％がフリーミアム、有料市場は縮小」AppAnnieが語るアプリストア9つのトレンド。D2CRアプリセミナー
+http://appmarketinglabo.net/appannie-apptrend/
+
+■「ブレイブフロンティア（gumi）とLINEレンジャーが海外トップ2の日本アプリ」AppAnnieが語る世界のアプリ市場。D2CRアプリセミナー
+http://appmarketinglabo.net/appmarket2014/
+
 ### 2015/12/02
 http://ascii.jp/elem/000/000/984/984291/
 
