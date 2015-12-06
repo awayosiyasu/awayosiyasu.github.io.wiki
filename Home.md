@@ -7,7 +7,8 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[Bookmark:参考サイト]]
 * [[Github Pages:メモ]]
 * [[Study: セキュリティエンジニア]]
-* [[Study: システム監査技術者]]
+* [[Study: システム監査技術者]] (H21-22)
+* [[Study: システム監査技術者2]]
 
 ## イタリア旅行
 
