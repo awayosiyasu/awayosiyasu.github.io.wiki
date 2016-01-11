@@ -10,6 +10,9 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[Study: システム監査技術者]] (H21-22)
 * [[Study: システム監査技術者2]] (H23)
 * [[Study: システム監査技術者3]] (H24)
+* [[Study: システム監査技術者4]] (H25)
+* [[Study: システム監査技術者5]] (H26)
+* [[Study: システム監査技術者6]] (H27)
 
 ## イタリア旅行
 
