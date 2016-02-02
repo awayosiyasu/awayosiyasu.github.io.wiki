@@ -3,6 +3,7 @@
 ### 2016/02/02
 
 ■ パソコンvsスマホ！利用時間が長いのはどっち？（ジャストシステム調べ）
+http://ecnomikata.com/ecnews/strategy/7766/
 
 ![](http://ecnomikata.com/ecnews/images/7766_thumbnail_mainmedia.jpg)
 
