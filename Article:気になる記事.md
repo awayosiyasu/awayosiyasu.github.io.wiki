@@ -1,6 +1,9 @@
 ## 気になる記事
 
 ### 2016/02/03
+□ 情報通信白書
+
+http://www.soumu.go.jp/johotsusintokei/whitepaper/h27.html
 
 □ Hype Cycle 2015 Gartner
 https://www.gartner.co.jp/press/html/pr20150827-01.html
