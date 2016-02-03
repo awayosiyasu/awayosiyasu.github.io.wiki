@@ -1,8 +1,18 @@
 ## 気になる記事
 
 ### 2016/02/03
+
+□ Hype Cycle 2015 Gartner
+https://www.gartner.co.jp/press/html/pr20150827-01.html
+
+![](https://www.gartner.co.jp/press/html/img/pr20150827-01_img02.gif)
+
 □ 甦る巨人 サティア・ナデラのマイクロソフト
+
 http://wired.jp/special/2015/microsoft-nadella/
+
+
+
 
 ### 2016/02/02
 
