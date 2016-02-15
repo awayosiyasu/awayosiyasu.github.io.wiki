@@ -2,7 +2,7 @@
 <style type="text/css">  
 <!-- 
     CSSの指定を記述 
-h1,h2,h3,h4 {font-size: 20px; color:red;}
+h1,h2,h3,h4 {font-size: 5px; color:red;}
 -->  
 </style>
   
