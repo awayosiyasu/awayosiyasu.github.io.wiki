@@ -1,3 +1,5 @@
+<link href="http://awayosiyasu.github.io/assets/themes/the-program/css/style.css" rel="stylesheet"></link>
+
 h3. 3:Compsite パターン
 
 子も孫もひ孫も同じようなインターフェースを持っている構造
