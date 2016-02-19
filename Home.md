@@ -1,6 +1,7 @@
 Welcome to the awayosiyasu.github.io wiki!
 
 ## メモ
+* [[Work:メモ]]
 * [[Study:Pythonプログラミング]]
 * [[Issue:解決したい問題]]
 * [[Article:気になる記事]]
