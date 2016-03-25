@@ -7,6 +7,7 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[Article:気になる記事]]
 * [[Bookmark:参考サイト]]
 * [[Github Pages:メモ]]
+* [[Study: システムアーキテクト]]
 * [[Study: セキュリティエンジニア]]
 * [[Study: システム監査技術者]] (H21-22)
 * [[Study: システム監査技術者2]] (H23)
