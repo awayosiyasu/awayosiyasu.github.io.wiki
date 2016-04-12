@@ -1,5 +1,8 @@
 ## 気になる記事
 
+### 2016/04/12
+* http://www.itmedia.co.jp/news/articles/1604/12/news062.html
+
 ### 2016/02/03
 □ 情報通信白書
 
