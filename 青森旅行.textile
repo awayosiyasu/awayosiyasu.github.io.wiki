@@ -27,8 +27,8 @@ h3. 食事
 h3. 資料
 
 * 弘前公園・弘前城
-** 弘前公園: http://www.hirosakipark.jp/viewspot.html
-** 弘前公園Wiki: https://ja.wikipedia.org/wiki/弘前公園
+** 弘前公園:http://www.hirosakipark.jp/viewspot.html
+** 弘前公園Wiki:https://ja.wikipedia.org/wiki/弘前公園
 * 新青森駅
 ** コインロッカー
 *** https://www.jreast.co.jp/estation/stations/854.html
