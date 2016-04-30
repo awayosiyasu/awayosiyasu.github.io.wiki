@@ -1,6 +1,7 @@
 Welcome to the awayosiyasu.github.io wiki!
 
 ## メモ
+* [[青森旅行]]
 * [[Work:メモ]]
 * [[Study:Pythonプログラミング]]
 * [[Issue:解決したい問題]]
