@@ -28,18 +28,19 @@ h3. 資料
 
 * 弘前公園・弘前城
 ** "弘前公園":http://www.hirosakipark.jp/viewspot.html
+** "桜コース":http://www.hirosakipark.jp/8998.html
 ** "弘前公園Wiki":https://ja.wikipedia.org/wiki/弘前公園
 * 新青森駅
 ** コインロッカー
-*** https://www.jreast.co.jp/estation/stations/854.html
+*** "新青森駅構内図":https://www.jreast.co.jp/estation/stations/854.html
 *** 在来線改札口左
-*** http://locker1.exblog.jp/21112295/
+*** "コインロッカー写真":http://locker1.exblog.jp/21112295/
 
 h3. 宿泊
 
 * 星野リゾート青森屋
-** https://www.google.co.jp/maps/place/星野リゾート+青森屋/@40.6613131,141.3385452,14z/data=!4m2!3m1!1s0x5f9b5c33ee155555:0xe9f530740fec9a14
-** http://noresoreaomoriya.jp
+** "Google map":https://www.google.co.jp/maps/place/星野リゾート+青森屋/@40.6613131,141.3385452,14z/data=!4m2!3m1!1s0x5f9b5c33ee155555:0xe9f530740fec9a14
+** "公式サイト":http://noresoreaomoriya.jp
 
 h2. 2日目 - 2016/05/02
 
@@ -55,6 +56,13 @@ h3. 食事
 * 朝食
 ** 星野リゾート青森屋
 * 昼食
+** 角館で食べる
+* 夕食
+** ホテル鹿角
+
+h3. 資料
+
+* 
 
 h2. 3日目
 
