@@ -1,3 +1,5 @@
+http://www.python.jp/Zope/Zope.1
+
 * 複数の場所を入力して、宿泊地を決めると旅行プランを出してくれるサイト
 
 * Surface USBデバイスから起動
