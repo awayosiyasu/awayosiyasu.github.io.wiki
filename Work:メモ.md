@@ -11,3 +11,5 @@ http://www.python.jp/Zope/Zope.1
 3. 手順 3: 	Surface の音量を下げるボタンを長押しします。
 4. 手順 4: 	音量を下げるボタンを押したまま、電源ボタンを押して離します。
 5. 手順 5: 	画面に表示される指示に従って USB ドライブから起動します。
+
+find /etc -type f -print | xargs grep hoge /dev/null
