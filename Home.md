@@ -1,6 +1,7 @@
 Welcome to the awayosiyasu.github.io wiki!
 
 ## メモ
+* [[mac 設定]]
 * [[青森旅行]]
 * [[Work:メモ]]
 * [[Study:Pythonプログラミング]]
