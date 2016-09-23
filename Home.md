@@ -1,15 +1,20 @@
 Welcome to the awayosiyasu.github.io wiki!
 
+## 旅行
+* [[青森旅行]] 201605
+* [[上田・ワイナリー 20161010]]
+
 ## メモ
 * [[ubuntu 設定]]
 * [[mac 設定]]
-* [[青森旅行]]
 * [[Work:メモ]]
-* [[Study:Pythonプログラミング]]
 * [[Issue:解決したい問題]]
 * [[Article:気になる記事]]
 * [[Bookmark:参考サイト]]
 * [[Github Pages:メモ]]
+
+## 勉強
+* [[Study:Pythonプログラミング]]
 * [[Study: システムアーキテクト]]
 * [[Study: セキュリティエンジニア]]
 * [[Study: システム監査技術者]] (H21-22)
@@ -18,4 +23,3 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[Study: システム監査技術者4]] (H25)
 * [[Study: システム監査技術者5]] (H26)
 * [[Study: システム監査技術者6]] (H27)
-
