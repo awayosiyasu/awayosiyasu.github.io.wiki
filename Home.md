@@ -5,6 +5,7 @@ Welcome to the awayosiyasu.github.io wiki!
 * [[上田・ワイナリー 20161010]]
 
 ## メモ
+* [[PBL]]
 * [[ubuntu 設定]]
 * [[mac 設定]]
 * [[Work:メモ]]
