@@ -15,31 +15,31 @@
 #### (2) 加えたい点
 
 1. 「大規模プロジェクト」だけでなく「アジャイルなプロジェクト」を加えたい。
-  * アジャイルなプロジェクト：やりながら考える→スタートアップ＝事業アーキテクトに繋がる
-  * 「ITサービスマネジメント」的な要素も必要とされているかも
-    * サービスマネジメント：製品のサービス化、顧客の評価を製品にフィードバック、DevOpsの考え方
-      * https://ja.wikipedia.org/wiki/DevOps
-      * https://ja.wikipedia.org/wiki/BizDevOps
-    * http://www.fujitsu.com/jp/group/itmps/resources/featurestories/vol2/
+    * アジャイルなプロジェクト：やりながら考える→スタートアップ＝事業アーキテクトに繋がる
+    * 「ITサービスマネジメント」的な要素も必要とされているかも
+      * サービスマネジメント：製品のサービス化、顧客の評価を製品にフィードバック、DevOpsの考え方
+        * https://ja.wikipedia.org/wiki/DevOps
+        * https://ja.wikipedia.org/wiki/BizDevOps
+      * http://www.fujitsu.com/jp/group/itmps/resources/featurestories/vol2/
 2. *必要なプロジェクトマネジメント能力* は「タレントトライアングル」を意識したい
-  * プロジェクト実務者にとって重要なスキルセット
-    * テクニカル・プロジェクトマネジメント
-    * リーダーシップ
-    * 戦略とビジネスマネジメント
+    * プロジェクト実務者にとって重要なスキルセット
+      * テクニカル・プロジェクトマネジメント
+      * リーダーシップ
+      * 戦略とビジネスマネジメント
 
 #### (3) 資料
 
 1. アジャイルマネジメント
-  * PMI日本支部はアジャイルプロジェクトマネジメント研究会を中心に、アジャイルに取り組んでいます
-    * http://www.agilejapan.org/2015/image/AgileJapan.2015_PMI.pdf
-  *  PMI Agile Certified Practitioner (PMI-ACP) SM
-    * http://www.pmdi.jp/article/14575718.html
-  *　アジャイル プロジェクト マネジメント意識調査報告 2016 (PMI)
-    * https://www.pmi-japan.org/topics/pdf/PMI_Japan_Chapter_Agile_Survey_2016.pdf
-      * 自部門でアジャイルを導入しているか：導入 37%、やめた 11%、未導入 45%、わからない 7%
-      * 期待は大きいが、人には推奨できないとの声も（まだ時期尚早）
+    * PMI日本支部はアジャイルプロジェクトマネジメント研究会を中心に、アジャイルに取り組んでいます
+      * http://www.agilejapan.org/2015/image/AgileJapan.2015_PMI.pdf
+    *  PMI Agile Certified Practitioner (PMI-ACP) SM
+      * http://www.pmdi.jp/article/14575718.html
+    *　アジャイル プロジェクト マネジメント意識調査報告 2016 (PMI)
+      * https://www.pmi-japan.org/topics/pdf/PMI_Japan_Chapter_Agile_Survey_2016.pdf
+        * 自部門でアジャイルを導入しているか：導入 37%、やめた 11%、未導入 45%、わからない 7%
+        * 期待は大きいが、人には推奨できないとの声も（まだ時期尚早）
 2. タレントトライアングル
-  * https://www.pmi-japan.org/pmp_license/pdf/Talent_Triangle_and_CCRS_2015.7.30.pdf
+    * https://www.pmi-japan.org/pmp_license/pdf/Talent_Triangle_and_CCRS_2015.7.30.pdf
 
 ### 1-3. プロジェクトスコープ概要
 
@@ -57,7 +57,7 @@
 
 #### (0) プロジェクトの要求事項とは
 
-* 
+
 
 
 ## 2. プロジェクト計画書
